@@ -83,3 +83,17 @@ Contact
 -------
 
 You can contact the original developer of the Freeze plugin by email at **arjunyg@gmail.com**.
+
+---
+
+## Revival port — Paper 1.21.1
+
+This repository is an unofficial revival fork of [arjunyg/Freeze](https://github.com/arjunyg/Freeze). The original project is no longer maintained for current servers, so it has been ported to **Paper 1.21.1** (Java 21). All credit for the original plugin goes to its original author(s). The original license and copyright notices are preserved unchanged — see `GPL.txt` in this repository (license: GPL-3.0 (GPL.txt)).
+
+Current port version: **0.3-lakuna.1** — see [CHANGELOG.md](CHANGELOG.md) for the port's change history.
+
+What changed in the port:
+- Maven build added (original makefile/javac layout kept); Paper API 1.21.1; Java 21.
+- getOnlinePlayers() adapted to the Collection return type.
+- Removed the defunct mcstats Metrics integration.
+- Fixed an inverted whitelist condition that made /freeze off unable to disable the plugin (and reversed its messages).
