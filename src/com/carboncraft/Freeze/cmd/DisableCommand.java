@@ -23,7 +23,7 @@ public class DisableCommand extends CommandComponent {
             return;
         }
         Server server = plugin.getServer();
-        if (!server.hasWhitelist()) {
+        if (server.hasWhitelist()) {
             server.setWhitelist(false);
             sender.sendMessage(ChatColor.GREEN + "Disabled the whitelist.");
         }

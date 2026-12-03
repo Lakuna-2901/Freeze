@@ -22,7 +22,7 @@ public class FreezeCommand extends CommandComponent {
             sender.sendMessage(ChatColor.RED + "Freeze takes no arguments.");
             return;
         }
-        Player[] players = plugin.getServer().getOnlinePlayers();
+        java.util.Collection<? extends Player> players = plugin.getServer().getOnlinePlayers();
         int count = 0;
         for (Player p : players) {
             if (!p.isWhitelisted()) {

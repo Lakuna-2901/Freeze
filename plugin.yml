@@ -1,7 +1,8 @@
-name: Freeze 
+name: Freeze
 author: Arjun Govindjee
 description: Automatically whitelist any online users.
-version: 0.3
+version: 0.3-lakuna.1
+api-version: '1.21'
 main: com.carboncraft.freeze.Freeze
 
 commands:

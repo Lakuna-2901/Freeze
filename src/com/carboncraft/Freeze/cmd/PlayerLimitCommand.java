@@ -35,7 +35,7 @@ public class PlayerLimitCommand extends CommandComponent {
             return;
         }
         if (pLimit > 0) {
-            ArrayList<Player> players = new ArrayList<Player>(Arrays.asList(plugin.getServer().getOnlinePlayers()));
+            ArrayList<Player> players = new ArrayList<Player>(plugin.getServer().getOnlinePlayers());
             Collections.shuffle(players);
             int count = 0;
             for (Player p : players) {
